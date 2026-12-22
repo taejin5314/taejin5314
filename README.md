@@ -18,12 +18,14 @@ two files at the median. The source is private. The page replays its real runs, 
 
 [![One real run of the loop, replayed from its event log](assets/creator-assist-run.gif)](https://taejin5314.github.io/agent.html)
 
-- **1,005 changes merged to `main` by the loop itself** in eight weeks, to 10 November 2026. 69% passed on the first
-  attempt, with a median of about 10 minutes from start to `main`.
+Counts to 10 November 2026:
+
+- **1,005 changes merged to `main` by the loop itself** in eight weeks. 69% passed on the first attempt, with a median
+  of about 10 minutes from start to `main`.
 - **In 286 of 1,302 recorded runs it stopped and asked** instead of guessing. A boundary gate rejected 315 attempts
   that touched files outside their task, and an independent reviewer sent 392 changes back.
-- **249 architecture decision records** by that day, each tied to the measurement or incident behind it, and 389 test
-  files that every change the loop merges had to pass.
+- **249 architecture decision records**, each tied to the measurement or incident behind it, and 389 test files. Every
+  code change the loop merges has to pass the whole suite.
 
 ### [autoMeetic](https://github.com/taejin5314/autoMeetic): a real-time AI meeting copilot
 
